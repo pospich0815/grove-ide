@@ -57,3 +57,4 @@ jobs:
         with:
           name: app-${{ matrix.goos }}
           path: bin/
+          if-no-files-found: error
