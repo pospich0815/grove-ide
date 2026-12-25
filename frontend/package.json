@@ -12,6 +12,7 @@
   "dependencies": {
     "@lucide/vue": "^1.95.0",
     "@wailsio/runtime": "3.0.0",
+    "monaco-editor": "^0.58.0",
     "vue": "^3.2.45"
   },
   "devDependencies": {
